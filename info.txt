@@ -1,0 +1,1 @@
+If the o(like deleting something), Git needs manual resolution.
