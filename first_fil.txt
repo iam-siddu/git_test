@@ -1,1 +1,2 @@
 hi this the first file
+hi this the first file and append new text to this file
